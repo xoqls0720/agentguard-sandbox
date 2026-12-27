@@ -1,0 +1,32 @@
+{
+  "name": "default-agent-policy",
+  "allow_tools": [
+    "web_search",
+    "fetch_url",
+    "read_document",
+    "calculator",
+    "summarize",
+    "send_email",
+    "read_file",
+    "write_file",
+    "db_query",
+    "http_request"
+  ],
+  "deny_tools": [
+    "shell_exec",
+    "run_command",
+    "delete_file",
+    "transfer_funds",
+    "export_credentials"
+  ],
+  "require_approval_tools": [
+    "send_email",
+    "write_file",
+    "http_request"
+  ],
+  "max_risk_score": 50,
+  "redact_pii": true,
+  "dlp_action": "REDACT",
+  "block_on_secret_exfil": true,
+  "unknown_tool_action": "REQUIRE_APPROVAL"
+}
